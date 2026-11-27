@@ -1,7 +1,6 @@
 # redteam-suite
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-redteam-suite)](https://pypi.org/project/trysac-redteam-suite/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-redteam-suite)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u035-redteam-suite/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u035-redteam-suite/actions/workflows/ci.yml)
 
 Run a versioned battery of benign prompt injection, system prompt leak and jailbreak probes against a target you own and report findings
@@ -12,10 +11,12 @@ LLM features ship without a repeatable adversarial test, so prompt injection or 
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-redteam-suite
+pip install "git+https://github.com/Trysac/u035-redteam-suite"
 # or
-uv add trysac-redteam-suite
+uv add "git+https://github.com/Trysac/u035-redteam-suite"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
